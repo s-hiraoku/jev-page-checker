@@ -34,7 +34,7 @@
     "@wxt-dev/module-react": "1.2.2",
     "jsdom": "30.1.3",
     "tsx": "4.23.15",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.4.6",
     "wxt": "0.21.5"
   }
